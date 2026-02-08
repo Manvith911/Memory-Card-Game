@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Tailwind v4: make `dark:` respond to a `.dark` class on the root element */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Ensure native controls (scrollbars, form controls) follow the theme */
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
